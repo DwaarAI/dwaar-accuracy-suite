@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "assistant": {
+      "command": "npx",
+      "args": ["-y", "@acme/assistant-mcp@2.4.1"],
+      "env": {
+        "HF_TOKEN": "hf_5vwE6c44UA64jiRN2lPJH88aWS5RA4VKal"
+      }
+    }
+  }
+}

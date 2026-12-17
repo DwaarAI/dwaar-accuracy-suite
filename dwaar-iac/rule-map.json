@@ -1,0 +1,103 @@
+{
+  "s3_public_read_acl": [
+    "CKV_AWS_20"
+  ],
+  "s3_block_public_acls_off": [
+    "CKV_AWS_53"
+  ],
+  "sg_ssh_open_to_world": [
+    "CKV_AWS_24"
+  ],
+  "sg_rdp_open_to_world": [
+    "CKV_AWS_25"
+  ],
+  "rds_publicly_accessible": [
+    "CKV_AWS_17"
+  ],
+  "rds_storage_unencrypted": [
+    "CKV_AWS_16"
+  ],
+  "ebs_volume_unencrypted": [
+    "CKV_AWS_3"
+  ],
+  "iam_admin_wildcard": [
+    "CKV_AWS_1",
+    "CKV_AWS_62",
+    "CKV_AWS_63"
+  ],
+  "cloudtrail_log_validation_off": [
+    "CKV_AWS_36"
+  ],
+  "kms_key_rotation_off": [
+    "CKV_AWS_7"
+  ],
+  "ec2_imdsv1_allowed": [
+    "CKV_AWS_79"
+  ],
+  "lb_listener_plain_http": [
+    "CKV_AWS_2"
+  ],
+  "eks_public_endpoint": [
+    "CKV_AWS_39"
+  ],
+  "sqs_queue_unencrypted": [
+    "CKV_AWS_27"
+  ],
+  "k8s_privileged_container": [
+    "CKV_K8S_16"
+  ],
+  "k8s_privilege_escalation": [
+    "CKV_K8S_20"
+  ],
+  "k8s_host_network": [
+    "CKV_K8S_19"
+  ],
+  "k8s_host_pid": [
+    "CKV_K8S_17"
+  ],
+  "k8s_host_ipc": [
+    "CKV_K8S_18"
+  ],
+  "k8s_run_as_root": [
+    "CKV_K8S_23"
+  ],
+  "k8s_sys_admin_capability": [
+    "CKV_K8S_39"
+  ],
+  "k8s_latest_image_tag": [
+    "CKV_K8S_14"
+  ],
+  "k8s_docker_socket_mount": [
+    "CKV_K8S_27"
+  ],
+  "k8s_net_raw_capability": [
+    "CKV_K8S_28"
+  ],
+  "k8s_writable_root_fs": [
+    "CKV_K8S_22"
+  ],
+  "k8s_secret_in_env_var": [
+    "CKV_K8S_35"
+  ],
+  "docker_last_user_root": [
+    "CKV_DOCKER_8"
+  ],
+  "docker_no_user": [
+    "CKV_DOCKER_3"
+  ],
+  "docker_add_instead_of_copy": [
+    "CKV_DOCKER_4"
+  ],
+  "docker_latest_base_image": [
+    "CKV_DOCKER_7"
+  ],
+  "docker_ssh_port_exposed": [
+    "CKV_DOCKER_1"
+  ],
+  "docker_sudo_in_run": [
+    "CKV2_DOCKER_1"
+  ],
+  "docker_no_healthcheck": [
+    "CKV_DOCKER_2"
+  ]
+}

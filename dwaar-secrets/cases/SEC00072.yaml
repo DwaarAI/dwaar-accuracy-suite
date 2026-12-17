@@ -1,0 +1,3 @@
+env:
+  - name: DB_PASSWORD
+    value: {{ .Values.db.password | quote }}

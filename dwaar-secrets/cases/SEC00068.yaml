@@ -1,0 +1,2 @@
+payments:
+  api_key: vault:secret/data/payments#api_key

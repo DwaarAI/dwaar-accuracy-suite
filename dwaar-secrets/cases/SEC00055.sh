@@ -1,0 +1,1 @@
+heroku config:set --app acme-web HEROKU_API_KEY=HRKU-AAqipwxGIqXh9pbrkWHigO9KhHifr_E8uoBtZHcJmNK8HETXnM6XYU8kUxbX

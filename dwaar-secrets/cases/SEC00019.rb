@@ -1,0 +1,1 @@
+Stripe.api_key = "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"

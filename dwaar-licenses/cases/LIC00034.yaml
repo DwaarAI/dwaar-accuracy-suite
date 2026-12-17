@@ -1,0 +1,5 @@
+cases:
+  - file: vendor/ringbuf.c
+    expected: GPL-2.0-or-later
+  - file: vendor/agpl_snippet.py
+    expected: AGPL-3.0-or-later

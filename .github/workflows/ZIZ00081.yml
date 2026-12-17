@@ -1,0 +1,16 @@
+name: Issue comment command
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Parse command
+        run: |
+          body=${{ github.event.comment.body }}
+          if [ "${body#/retest}" != "$body" ]; then ./scripts/retest.sh; fi

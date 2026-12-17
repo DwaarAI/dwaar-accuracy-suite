@@ -1,0 +1,13 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Resources:
+  OrdersDb:
+    Type: AWS::RDS::DBInstance
+    Properties:
+      Engine: postgres
+      EngineVersion: "16.4"
+      DBInstanceClass: db.t4g.medium
+      AllocatedStorage: "50"
+      MasterUsername: orders_admin
+      ManageMasterUserPassword: true
+      PubliclyAccessible: false
+      StorageEncrypted: true

@@ -1,0 +1,3 @@
+db_password: ENC[AES256_GCM,data:XgtNeupGYFARhgP2cAfzRoqb,iv:kHq7UVa2n3+Hf1SNAqHxc4Dt6duTWhFeNQo7AI3KnFg=,tag:xGxi4VQOU+q5VHfrKClg1A==,type:str]
+sops:
+  version: 3.9.1

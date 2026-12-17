@@ -1,0 +1,2 @@
+database:
+  url: postgres://app_rw:1ZCh6xIg#C382^LilMX2@db.prod.internal:5432/payments

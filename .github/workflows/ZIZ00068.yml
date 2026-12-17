@@ -1,0 +1,22 @@
+name: Review notifier
+
+on:
+  pull_request_review:
+    types: [submitted]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Forward review
+        run: |
+          printf '%s\n' "$REVIEW_BODY" > review.txt
+          ./scripts/notify-chat.sh review.txt
+        env:
+          REVIEW_BODY: ${{ github.event.review.body }}

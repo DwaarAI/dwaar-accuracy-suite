@@ -1,0 +1,12 @@
+openssl_conf = openssl_init
+
+[openssl_init]
+ssl_conf = ssl_sect
+
+[ssl_sect]
+system_default = system_default_sect
+
+[system_default_sect]
+# MinProtocol = TLSv1
+# kept for the 2019 POS terminals, removed in CHG-1182
+MinProtocol = TLSv1.2

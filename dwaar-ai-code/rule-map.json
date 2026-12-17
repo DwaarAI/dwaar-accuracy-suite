@@ -1,0 +1,102 @@
+{
+  "llm_output_to_exec": [
+    "ai.ai-best-practices.llm-output-to-exec.llm-output-to-exec-python",
+    "ai.ai-best-practices.llm-output-to-exec.llm-output-to-exec-javascript",
+    "ai.ai-best-practices.langchain-dangerous-exec.langchain-dangerous-exec-python",
+    "python.ai.dwaar.python.ai.llm-output-to-code-execution",
+    "javascript.ai.dwaar.javascript.ai.llm-output-to-code-execution"
+  ],
+  "user_input_in_system_prompt": [
+    "ai.ai-best-practices.openai-user-input-in-system-prompt.openai-user-input-in-system-prompt-python",
+    "ai.ai-best-practices.openai-user-input-in-system-prompt.openai-user-input-in-system-prompt-js",
+    "ai.ai-best-practices.anthropic-user-input-in-system-prompt.anthropic-user-input-in-system-prompt-python",
+    "ai.ai-best-practices.anthropic-user-input-in-system-prompt.anthropic-user-input-in-system-prompt-js",
+    "ai.ai-best-practices.gemini-user-input-in-system-prompt.gemini-user-input-in-system-prompt-python",
+    "ai.ai-best-practices.gemini-user-input-in-system-prompt.gemini-user-input-in-system-prompt-js",
+    "ai.ai-best-practices.mistral-user-input-in-system-prompt.mistral-user-input-in-system-prompt-python",
+    "ai.ai-best-practices.mistral-user-input-in-system-prompt.mistral-user-input-in-system-prompt-js",
+    "ai.ai-best-practices.cohere-user-input-in-system-prompt.cohere-user-input-in-system-prompt-python",
+    "ai.ai-best-practices.cohere-user-input-in-system-prompt.cohere-user-input-in-system-prompt-js"
+  ],
+  "hardcoded_llm_api_key": [
+    "ai.ai-best-practices.openai-hardcoded-api-key.openai-hardcoded-api-key-go",
+    "ai.ai-best-practices.openai-hardcoded-api-key.openai-hardcoded-api-key-java",
+    "ai.ai-best-practices.openai-hardcoded-api-key.openai-hardcoded-api-key-javascript",
+    "ai.ai-best-practices.openai-hardcoded-api-key.openai-hardcoded-api-key-python",
+    "ai.ai-best-practices.openai-hardcoded-api-key.openai-hardcoded-api-key-ruby",
+    "ai.ai-best-practices.anthropic-hardcoded-api-key.anthropic-hardcoded-api-key-go",
+    "ai.ai-best-practices.anthropic-hardcoded-api-key.anthropic-hardcoded-api-key-java",
+    "ai.ai-best-practices.anthropic-hardcoded-api-key.anthropic-hardcoded-api-key-javascript",
+    "ai.ai-best-practices.anthropic-hardcoded-api-key.anthropic-hardcoded-api-key-python",
+    "ai.ai-best-practices.anthropic-hardcoded-api-key.anthropic-hardcoded-api-key-ruby",
+    "ai.ai-best-practices.gemini-hardcoded-api-key.gemini-hardcoded-api-key-go",
+    "ai.ai-best-practices.gemini-hardcoded-api-key.gemini-hardcoded-api-key-java",
+    "ai.ai-best-practices.gemini-hardcoded-api-key.gemini-hardcoded-api-key-javascript",
+    "ai.ai-best-practices.gemini-hardcoded-api-key.gemini-hardcoded-api-key-python",
+    "ai.ai-best-practices.huggingface-hardcoded-api-key.huggingface-hardcoded-api-key-javascript",
+    "ai.ai-best-practices.huggingface-hardcoded-api-key.huggingface-hardcoded-api-key-python",
+    "ai.ai-best-practices.mistral-hardcoded-api-key.mistral-hardcoded-api-key-javascript",
+    "ai.ai-best-practices.mistral-hardcoded-api-key.mistral-hardcoded-api-key-python",
+    "ai.ai-best-practices.cohere-hardcoded-api-key.cohere-hardcoded-api-key-javascript",
+    "ai.ai-best-practices.cohere-hardcoded-api-key.cohere-hardcoded-api-key-python",
+    "ai.ai-best-practices.llm-api-key-in-source.llm-api-key-in-source-go",
+    "ai.ai-best-practices.llm-api-key-in-source.llm-api-key-in-source-java",
+    "ai.ai-best-practices.llm-api-key-in-source.llm-api-key-in-source-javascript",
+    "ai.ai-best-practices.llm-api-key-in-source.llm-api-key-in-source-python",
+    "ai.ai-best-practices.llm-api-key-in-source.llm-api-key-in-source-ruby"
+  ],
+  "mcp_command_injection": [
+    "ai.ai-best-practices.mcp-command-injection.mcp-command-injection-python"
+  ],
+  "mcp_ssrf": [
+    "ai.ai-best-practices.mcp-ssrf.mcp-ssrf-python"
+  ],
+  "mcp_unsanitized_return": [
+    "ai.ai-best-practices.mcp-unsanitized-return.mcp-unsanitized-return-python"
+  ],
+  "mcp_credential_in_response": [
+    "ai.ai-best-practices.mcp-credential-in-response.mcp-credential-in-response-python"
+  ],
+  "mcp_tool_poisoning": [
+    "ai.ai-best-practices.mcp-tool-poisoning.mcp-tool-poisoning-generic"
+  ],
+  "mcp_typosquatted_tool": [
+    "ai.ai-best-practices.mcp-typosquatted-tool-name.mcp-typosquatted-tool-name-python"
+  ],
+  "mcp_config_secret": [
+    "ai.ai-best-practices.mcp-hardcoded-config-secret.mcp-hardcoded-config-secret-generic"
+  ],
+  "agent_permission_bypass": [
+    "ai.ai-best-practices.claude-settings-bypass-permissions.claude-settings-bypass-permissions-generic"
+  ],
+  "mcp_auto_enable": [
+    "ai.ai-best-practices.claude-settings-auto-enable-mcp.claude-settings-auto-enable-mcp-generic"
+  ],
+  "api_base_url_override": [
+    "ai.ai-best-practices.claude-settings-env-url-override.claude-settings-env-url-override-generic"
+  ],
+  "hidden_unicode_instructions": [
+    "ai.ai-best-practices.ai-config-hidden-unicode.ai-config-hidden-unicode-generic"
+  ],
+  "hook_remote_script": [
+    "ai.ai-best-practices.hooks-wget-pipe-bash.hooks-wget-pipe-bash-generic"
+  ],
+  "hook_command_injection": [
+    "ai.ai-best-practices.hooks-unquoted-variable.hooks-unquoted-variable-bash-taint",
+    "ai.ai-best-practices.hooks-unquoted-variable.hooks-unquoted-variable-bash-eval",
+    "ai.ai-best-practices.hooks-no-input-validation.hooks-no-input-validation-bash"
+  ],
+  "hook_unconditional_allow": [
+    "ai.ai-best-practices.hooks-unconditional-allow.hooks-unconditional-allow-generic"
+  ],
+  "hook_path_traversal": [
+    "ai.ai-best-practices.hooks-path-traversal.hooks-path-traversal-python",
+    "ai.ai-best-practices.hooks-sensitive-file-access.hooks-sensitive-file-access-python"
+  ],
+  "hook_dns_exfiltration": [
+    "ai.ai-best-practices.hooks-dns-exfiltration.hooks-dns-exfiltration-generic"
+  ],
+  "llm_output_to_sql": [],
+  "llm_output_to_html": [],
+  "secret_in_prompt": []
+}

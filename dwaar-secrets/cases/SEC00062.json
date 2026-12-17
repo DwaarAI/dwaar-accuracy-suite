@@ -1,0 +1,3 @@
+{
+  "dbPasswordArn": "arn:aws:secretsmanager:us-east-1:123456789012:secret:prod/db-password-H1QvVF"
+}

@@ -1,0 +1,47 @@
+{
+  "template_injection": [
+    "zizmor/template-injection"
+  ],
+  "dangerous_triggers": [
+    "zizmor/dangerous-triggers"
+  ],
+  "github_env": [
+    "zizmor/github-env"
+  ],
+  "insecure_commands": [
+    "zizmor/insecure-commands"
+  ],
+  "excessive_permissions": [
+    "zizmor/excessive-permissions"
+  ],
+  "secrets_inherit": [
+    "zizmor/secrets-inherit"
+  ],
+  "overprovisioned_secrets": [
+    "zizmor/overprovisioned-secrets"
+  ],
+  "hardcoded_container_credentials": [
+    "zizmor/hardcoded-container-credentials"
+  ],
+  "artipacked": [
+    "zizmor/artipacked"
+  ],
+  "unpinned_uses": [
+    "zizmor/unpinned-uses"
+  ],
+  "unpinned_images": [
+    "zizmor/unpinned-images"
+  ],
+  "cache_poisoning": [
+    "zizmor/cache-poisoning"
+  ],
+  "bot_conditions": [
+    "zizmor/bot-conditions"
+  ],
+  "unsound_contains": [
+    "zizmor/unsound-contains"
+  ],
+  "unsound_condition": [
+    "zizmor/unsound-condition"
+  ]
+}

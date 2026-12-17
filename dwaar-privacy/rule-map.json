@@ -1,0 +1,68 @@
+{
+  "lang_cookies": [
+    "csharp_lang_cookies",
+    "go_lang_cookies",
+    "java_lang_cookies",
+    "javascript_lang_cookies",
+    "php_lang_cookies",
+    "ruby_lang_cookies"
+  ],
+  "lang_exception": [
+    "csharp_lang_exception",
+    "go_lang_exception",
+    "java_lang_exception",
+    "kotlin_lang_exception",
+    "php_lang_exception",
+    "ruby_lang_exception"
+  ],
+  "lang_file_generation": [
+    "csharp_lang_file_generation",
+    "java_lang_file_generation",
+    "php_lang_file_generation",
+    "python_lang_file_generation"
+  ],
+  "lang_http_get_params": [
+    "javascript_lang_http_get_params",
+    "php_lang_http_get_params",
+    "python_lang_http_get_params"
+  ],
+  "lang_http_insecure": [
+    "kotlin_lang_http_insecure"
+  ],
+  "lang_jwt": [
+    "go_lang_jwt",
+    "java_lang_jwt",
+    "javascript_lang_jwt",
+    "ruby_lang_jwt"
+  ],
+  "lang_logger": [
+    "csharp_lang_logger",
+    "go_lang_logger",
+    "java_lang_logger",
+    "javascript_lang_logger",
+    "kotlin_lang_logger",
+    "php_lang_logger",
+    "python_lang_logger",
+    "ruby_lang_logger"
+  ],
+  "lang_session": [
+    "javascript_lang_session"
+  ],
+  "lang_standard_output": [
+    "kotlin_lang_standard_output",
+    "python_lang_standard_output"
+  ],
+  "lang_weak_hash": [
+    "go_lang_weak_hash",
+    "python_lang_weak_hash"
+  ],
+  "third_parties_openai": [
+    "python_third_parties_openai"
+  ],
+  "third_parties_segment": [
+    "javascript_third_parties_segment"
+  ],
+  "third_parties_sentry": [
+    "ruby_third_parties_sentry"
+  ]
+}

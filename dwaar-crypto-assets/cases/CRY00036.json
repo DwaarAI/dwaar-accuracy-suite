@@ -1,0 +1,7 @@
+{
+  "certificate": "payments.acme.internal",
+  "notBefore": "2019-03-01T00:00:00Z",
+  "notAfter": "2021-03-01T00:00:00Z",
+  "status": "expired",
+  "renewedBy": "CHG-20210214"
+}

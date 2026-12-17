@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "assistant": {
+      "command": "npx",
+      "args": ["-y", "@acme/assistant-mcp@2.4.1"],
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+      }
+    }
+  }
+}

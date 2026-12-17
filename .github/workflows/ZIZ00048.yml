@@ -1,0 +1,22 @@
+name: Integration
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/acme-corp/ci-node@sha256:0b4f6c2e8a1d3b5c7e9f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d3e5f7a9b1c3d
+      credentials:
+        username: ci-bot
+        password: ${{ secrets.GHCR_PULL_TOKEN }}
+    steps:
+      - name: Integration tests
+        run: |
+          npm ci
+          npm run test:integration

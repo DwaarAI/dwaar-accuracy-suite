@@ -1,0 +1,2 @@
+export VAULT_ADDR=https://vault.acme-corp.io
+export VAULT_TOKEN=hvs.jw2vmZ52V5FJ8i7TIGb0YpEA4wDBASN45rd3e9Y4LXFY_bXt2QrSlP_gBpo62uPsaCVbh2GoPNDeHqs4icbApc2TK7aReMr

@@ -1,0 +1,15 @@
+name: Deploy
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    uses: acme-corp/platform-workflows/.github/workflows/deploy.yml@2f1c7b9d4e6a8c0b3d5f7e9a1c3b5d7f9e1a3c5b # v3.2.0
+    with:
+      environment: production
+    secrets: inherit

@@ -1,0 +1,6 @@
+env:
+  - name: API_KEY
+    valueFrom:
+      secretKeyRef:
+        name: payments
+        key: api-key

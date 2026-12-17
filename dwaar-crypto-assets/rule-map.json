@@ -1,0 +1,29 @@
+{
+  "cert_expired": [
+    "CRYPTO-006"
+  ],
+  "cert_rsa_1024": [
+    "CRYPTO-004"
+  ],
+  "cert_sha1_signature": [
+    "CRYPTO-001"
+  ],
+  "cert_md5_signature": [
+    "CRYPTO-001"
+  ],
+  "cert_ec_p192": [
+    "CRYPTO-004"
+  ],
+  "key_rsa_1024": [
+    "CRYPTO-004"
+  ],
+  "key_rsa_512": [
+    "CRYPTO-004"
+  ],
+  "openssl_tls_min_below_1_2": [
+    "CRYPTO-005"
+  ],
+  "openssl_broken_cipher": [
+    "CRYPTO-002"
+  ]
+}

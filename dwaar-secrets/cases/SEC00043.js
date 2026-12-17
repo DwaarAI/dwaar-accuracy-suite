@@ -1,0 +1,1 @@
+const stripe = Stripe('pk_live_5zBNp9FhquwgEbp8QXtCWVR5wTJDreHVXlIES2mmpwhUxnVWHEuzPpB6vHhscTmKMQbsN3vjUsINGy6OITYkmLQBoJrV67ddiPL');

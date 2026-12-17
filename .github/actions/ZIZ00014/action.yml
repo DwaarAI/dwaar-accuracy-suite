@@ -1,0 +1,15 @@
+name: Announce release
+description: Posts the pull request title to the release channel
+inputs:
+  webhook:
+    description: Chat webhook URL
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Announce
+      shell: bash
+      run: |
+        curl -fsS -X POST -d "text=${{ github.event.pull_request.title }}" "$WEBHOOK"
+      env:
+        WEBHOOK: ${{ inputs.webhook }}

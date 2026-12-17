@@ -1,0 +1,2 @@
+GET https://api.acme-corp.io/v1/invoices
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtYmlsbGluZy0wNDM1ODciLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjU4NDMyMDAsImV4cCI6MTc5NzM3OTIwMH0._xB4yhurqjJBos9kLbUYd9cbIW7_e5cisXosJA6KnP5

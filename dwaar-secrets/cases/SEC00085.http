@@ -1,0 +1,2 @@
+POST https://billing.acme-corp.io/api/charge
+Authorization: Basic YmlsbGluZy1zdmM6RzZOWU8xSS13SkhxRnJBTkVFdGY=

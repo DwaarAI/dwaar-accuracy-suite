@@ -1,0 +1,17 @@
+name: Discussion mirror
+
+on:
+  discussion:
+    types: [created]
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Mirror discussion
+        run: |
+          ./scripts/mirror.sh --title "$DISCUSSION_TITLE"
+        env:
+          DISCUSSION_TITLE: ${{ github.event.discussion.title }}

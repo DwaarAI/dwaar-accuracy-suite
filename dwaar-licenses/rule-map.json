@@ -1,0 +1,78 @@
+{
+  "gpl_2_0_only": [
+    "GPL-2.0-only"
+  ],
+  "gpl_2_0_or_later": [
+    "GPL-2.0-or-later"
+  ],
+  "gpl_3_0_only": [
+    "GPL-3.0-only"
+  ],
+  "gpl_3_0_or_later": [
+    "GPL-3.0-or-later"
+  ],
+  "gpl_2_0_text": [
+    "GPL-2.0-only",
+    "GPL-2.0-or-later"
+  ],
+  "gpl_3_0_text": [
+    "GPL-3.0-only",
+    "GPL-3.0-or-later"
+  ],
+  "agpl_3_0_only": [
+    "AGPL-3.0-only"
+  ],
+  "agpl_3_0_or_later": [
+    "AGPL-3.0-or-later"
+  ],
+  "agpl_3_0_text": [
+    "AGPL-3.0-only",
+    "AGPL-3.0-or-later"
+  ],
+  "lgpl_2_1_only": [
+    "LGPL-2.1-only"
+  ],
+  "lgpl_2_1_or_later": [
+    "LGPL-2.1-or-later"
+  ],
+  "lgpl_3_0_or_later": [
+    "LGPL-3.0-or-later"
+  ],
+  "lgpl_2_1_text": [
+    "LGPL-2.1-only",
+    "LGPL-2.1-or-later"
+  ],
+  "lgpl_3_0_text": [
+    "LGPL-3.0-only",
+    "LGPL-3.0-or-later"
+  ],
+  "mpl_2_0": [
+    "MPL-2.0",
+    "MPL-2.0-no-copyleft-exception"
+  ],
+  "epl_1_0": [
+    "EPL-1.0"
+  ],
+  "epl_2_0": [
+    "EPL-2.0"
+  ],
+  "cddl_1_0": [
+    "CDDL-1.0"
+  ],
+  "eupl_1_2": [
+    "EUPL-1.2",
+    "EUPL-1.2+"
+  ],
+  "osl_3_0": [
+    "OSL-3.0"
+  ],
+  "sspl_1_0": [
+    "SSPL-1.0"
+  ],
+  "cc_by_sa_4_0": [
+    "CC-BY-SA-4.0"
+  ],
+  "cecill_2_1": [
+    "CECILL-2.1"
+  ]
+}

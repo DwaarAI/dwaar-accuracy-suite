@@ -1,0 +1,4 @@
+server:
+  tls:
+    # TLSv1 and TLSv1.1 are rejected by the load balancer policy
+    allowed: [TLSv1.2, TLSv1.3]

@@ -1,0 +1,92 @@
+{
+  "duplicate_condition": [
+    "go:S1862",
+    "java:S1862",
+    "php:S1862",
+    "ruby:S1862"
+  ],
+  "exception_not_thrown": [
+    "java:S3984",
+    "python:S3984"
+  ],
+  "global_isnan": [
+    "typescript:S7773"
+  ],
+  "identical_branches": [
+    "go:S3923",
+    "kotlin:S3923",
+    "python:S3923",
+    "typescript:S3923"
+  ],
+  "identical_operands": [
+    "go:S1764",
+    "kotlin:S1764",
+    "php:S1764",
+    "python:S1764",
+    "ruby:S1764"
+  ],
+  "impossible_size_check": [
+    "java:S3981",
+    "php:S3981"
+  ],
+  "invariant_return": [
+    "java:S3516",
+    "python:S3516"
+  ],
+  "jump_in_finally": [
+    "java:S1143",
+    "kotlin:S1143",
+    "python:S1143"
+  ],
+  "list_first_element": [
+    "python:S8519"
+  ],
+  "loop_runs_once": [
+    "php:S1751",
+    "python:S1751"
+  ],
+  "non_short_circuit_logic": [
+    "java:S2178"
+  ],
+  "nonexistent_operator": [
+    "java:S2757",
+    "javascript:S2757",
+    "php:S2757"
+  ],
+  "null_dereference": [
+    "java:S2259"
+  ],
+  "resource_not_closed": [
+    "java:S2095"
+  ],
+  "return_value_ignored": [
+    "java:S2201",
+    "python:S2201"
+  ],
+  "self_assignment": [
+    "go:S1656",
+    "java:S1656",
+    "php:S1656",
+    "ruby:S1656"
+  ],
+  "sort_without_comparator": [
+    "typescript:S2871"
+  ],
+  "string_reference_equality": [
+    "java:S4973"
+  ],
+  "switch_fallthrough": [
+    "java:S128",
+    "javascript:S128",
+    "php:S128"
+  ],
+  "unreachable_code": [
+    "go:S1763",
+    "python:S1763",
+    "ruby:S1763"
+  ],
+  "wrong_argument_count": [
+    "javascript:S930",
+    "python:S930"
+  ]
+}

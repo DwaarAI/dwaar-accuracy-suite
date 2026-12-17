@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "assistant": {
+      "command": "npx",
+      "args": ["-y", "@acme/assistant-mcp@2.4.1"],
+      "env": {
+        "ANTHROPIC_API_KEY": "sk-ant-api03-ZA3S65vUSeQEcbwW1bcA4ZfkZbP1CoWtrjz4FEI7shQBO23GaflZvzOQnHwxEVrG3MqoW4h2OCzFzTK8-oATeHbAA"
+      }
+    }
+  }
+}

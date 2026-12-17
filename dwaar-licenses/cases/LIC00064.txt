@@ -1,0 +1,4 @@
+Usage: lic-gate [options] PATH
+
+  --deny SPDX   fail when a dependency uses SPDX (repeatable), e.g. --deny GPL-3.0-only --deny AGPL-3.0-only
+  --allow SPDX  never fail on SPDX

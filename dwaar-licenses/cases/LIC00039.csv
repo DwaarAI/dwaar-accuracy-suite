@@ -1,0 +1,4 @@
+package,version,declared_license,decision
+readline,8.2,GPL-3.0-or-later,removed
+libgcrypt,1.10.3,LGPL-2.1-or-later,replaced by ring
+mongo-tools,100.9.4,SSPL-1.0,removed

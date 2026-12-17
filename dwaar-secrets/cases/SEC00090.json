@@ -1,0 +1,4 @@
+{
+  "password_reset_success": "Your password was reset",
+  "token_expired": "Your session token expired, sign in again"
+}

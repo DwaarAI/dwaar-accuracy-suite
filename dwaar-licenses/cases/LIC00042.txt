@@ -1,0 +1,3 @@
+# Subject: imperative, 50 characters
+#
+# Did you add third-party code? Name its license. GPL, LGPL and AGPL code needs approval from legal@northwind.example first.

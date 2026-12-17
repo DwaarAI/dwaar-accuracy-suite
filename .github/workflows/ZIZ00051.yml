@@ -1,0 +1,16 @@
+name: Triage new issue
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Log title
+        run: |
+          echo "New issue: ${{ github.event.issue.title }}"
+          ./scripts/triage.sh

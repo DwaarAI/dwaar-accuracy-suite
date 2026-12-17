@@ -1,0 +1,12 @@
+openssl_conf = openssl_init
+
+[openssl_init]
+ssl_conf = ssl_sect
+
+[ssl_sect]
+system_default = system_default_sect
+
+[system_default_sect]
+MinProtocol = TLSv1.2
+# CipherString = RC4-SHA:DES-CBC3-SHA
+CipherString = ECDHE-RSA-AES128-GCM-SHA256

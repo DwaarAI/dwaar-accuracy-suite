@@ -1,0 +1,16 @@
+name: Deploy
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    uses: acme-corp/platform-workflows/.github/workflows/deploy.yml@main
+    with:
+      environment: production
+    secrets:
+      deploy-key: ${{ secrets.DEPLOY_KEY }}
